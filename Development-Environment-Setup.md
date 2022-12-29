@@ -5,7 +5,12 @@
 
    - `git clone git@github.com:TiciaD/Receipt-Tracker.git` or `git clone https://github.com/TiciaD/Receipt-Tracker.git` 
 
-2. In the server folder, setup a virtual environment and activate it: 
+2. Add the secret key by:
+   - `cd server/core`
+   - Rename `sample.env` to `.env`
+   - Replace `<secret_key>` with the actual SECRET KEY
+
+3. In the server folder, setup a virtual environment and activate it: 
 
    - `cd server`  
    - `pip install virtualenv`  
@@ -18,15 +23,15 @@
    - `python3 -m venv <virtual-environment-name>`  
    - `source <virtual-environment-name>/bin/activate`
 
-3. Next install requirements and create a superuser: 
+4. Next install requirements and create a superuser: 
 
    - `pip install -r requirements.txt`  
    - `python manage.py createsuperuser`  
 
-3. Migrate data using:  
+5. Migrate data using:  
 
    - `python manage.py migrate`  
 
-4. Finally run the server using:  
+6. Finally run the server using:  
 
    - `python manage.py runserver`
