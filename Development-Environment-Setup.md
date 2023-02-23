@@ -36,3 +36,6 @@
 6. Finally run the server using:  
 
    - `python manage.py runserver`
+
+7. If you'd like to seed your database use:
+   - `python manage.py seed`
