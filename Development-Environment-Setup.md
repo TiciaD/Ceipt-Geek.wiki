@@ -30,7 +30,8 @@
 
 5. Migrate data using:  
 
-   - `python manage.py migrate`  
+   - `python manage.py migrate`
+   - `python manage.py migrate --run-syncdb`
 
 6. Finally run the server using:  
 
